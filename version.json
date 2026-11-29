@@ -2,6 +2,6 @@
     "versionCode":  1003,
     "versionName":  "1.003",
     "apkUrl":  "https://raw.githubusercontent.com/Aymen-RDZ/auto-resto-releases/main/AutoResto-1.003.apk",
-    "sha256":  "bafedf8b4dca15e7588a2abf2b83a6c6577c8e390a0d46647386ab4d5a435e54",
-    "notes":  "Quoi de neuf :\n- Connexion rétablie : le serveur bloquait les téléphones Android, le login et les réservations fonctionnent à nouveau\n- Notification du vendredi (Jumu'ah) avec son grave et verset\n- Partage de l'application, annonces de mise à jour et mode sûr après plantage\n- Les étudiants sans logement peuvent maintenant se connecter\n\nWhat's new:\n- Sign-in fixed: the server was blocking Android phones, so login and reservations work again\n- Blessed Friday (Jumu'ah) notification with a deep sound and a verse\n- Share the app, release announcements and safe mode after a crash\n- Non-resident students can now sign in"
+    "sha256":  "40a2cc6aef922c2e386450189b66f480f3b8039cf7a22cbb3806efd1e5e3d937",
+    "notes":  "Quoi de neuf :\n- Mise a jour compatible avec v1.002 : correction de la signature pour permettre la mise a jour dans l'application\n- Connexion et reservations retablies\n- Notification du vendredi (Jumu'ah)\n- Partage, annonces et mode sur apres plantage\n\nWhat's new:\n- v1.003 update now matches the v1.002 signing key so in-app updates work\n- Sign-in and reservations fixed\n- Blessed Friday reminder\n- Share, announcements and safe mode after a crash"
 }
