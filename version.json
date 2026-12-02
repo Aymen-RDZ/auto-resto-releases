@@ -2,6 +2,6 @@
   "versionCode": 1004,
   "versionName": "1.004",
   "apkUrl": "https://raw.githubusercontent.com/Aymen-RDZ/auto-resto-releases/main/AutoResto-1.004.apk",
-  "sha256": "9d3b7095fdd479513483405e3f9ac9500edbf2467f4507650259921021d8f97b",
-  "notes": "Quoi de neuf :\n- Connexion retablie : l'API JSON est maintenant servie par progres.mesrs.dz\n- Le mot de passe n'est jamais envoye au cloud\n- Compatible avec v1.002 et v1.003, mise a jour dans l'application\n\nWhat's new:\n- Sign-in fixed: the JSON API now runs on progres.mesrs.dz\n- Same signing key as v1.002 and v1.003, so in-app update works\n- Password is never sent to the cloud"
+  "sha256": "5dda044ca70f62c01ffcf06d5268ef8f74bf043a73ab61f17ffe7bab44a660a8",
+  "notes": "Quoi de neuf :\n- Connexion retablie : l'API JSON est servie par progres.mesrs.dz\n- Signature identique a la version d'origine (CN=Auto-Resto), donc la mise a jour dans l'application fonctionne\n- Le mot de passe n'est jamais envoye au cloud\n\nWhat's new:\n- Sign-in fixed: the JSON API now runs on progres.mesrs.dz\n- Signed with the original Auto-Resto release key, so in-app update works for users on the first release\n- Password is never sent to the cloud"
 }
