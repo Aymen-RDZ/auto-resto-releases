@@ -1,7 +1,7 @@
 {
-  "versionCode": 1004,
-  "versionName": "1.004",
-  "apkUrl": "https://raw.githubusercontent.com/Aymen-RDZ/auto-resto-releases/main/AutoResto-1.004.apk",
-  "sha256": "5dda044ca70f62c01ffcf06d5268ef8f74bf043a73ab61f17ffe7bab44a660a8",
-  "notes": "Quoi de neuf :\n- Connexion retablie : l'API JSON est servie par progres.mesrs.dz\n- Signature identique a la version d'origine (CN=Auto-Resto), donc la mise a jour dans l'application fonctionne\n- Le mot de passe n'est jamais envoye au cloud\n\nWhat's new:\n- Sign-in fixed: the JSON API now runs on progres.mesrs.dz\n- Signed with the original Auto-Resto release key, so in-app update works for users on the first release\n- Password is never sent to the cloud"
+  "versionCode": 1005,
+  "versionName": "1.005",
+  "apkUrl": "https://raw.githubusercontent.com/Aymen-RDZ/auto-resto-releases/main/AutoResto-1.005.apk",
+  "sha256": "5e19f4848f464aa6d0627fc1966ef73007917d92db33976eb93a5bc9015851d7",
+  "notes": "Quoi de neuf :\n- Cette nouvelle mise à jour (1.005) corrige des problèmes et réunit tous les utilisateurs qui étaient restés sur les anciennes versions de l'application.\n- Mise à jour dans l'application, sans désinstallation.\n- Le mot de passe n'est jamais envoyé au cloud\n\nWhat's new:\n- This new update (1.005) fixes issues and brings together all users who were on older versions of the application.\n- In-app update, no uninstall needed.\n- Password is never sent to the cloud"
 }
