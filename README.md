@@ -21,7 +21,7 @@ l'heure que tu choisis. Plus besoin d'être devant ton téléphone avant minuit.
 
 ## Installer
 
-1. Télécharge `AutoResto-1.002.apk` ci-dessus.
+1. Télécharge `AutoResto-1.005.apk` ci-dessus.
 2. Ouvre le fichier sur ton téléphone et accepte l'installation.
 3. Connecte-toi avec ton compte de la restauration universitaire.
 
